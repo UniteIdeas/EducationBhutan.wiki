@@ -1,5 +1,6 @@
-Welcome to the EducationBhutan project wiki!
-A project of Unite Ideas https://ideas.unite.un.org
+# EducationBhutan project
+
+**A collaborative project of [Unite Ideas](https://ideas.unite.un.org) for the Government of Bhutan.**  
 
 # Project Background
 
