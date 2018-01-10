@@ -4,7 +4,7 @@
 
 # Project Background
 
-Building an information system for the Government of Bhutan to manage resources at public and private schools, such as: facilities, courses, curricula, employees, teachers, student enrollment, at all levels of education.
+Building an information system for the Government of Bhutan to manage resources at public and private schools, such as: facilities, courses, curricula, employees, teachers, student enrollment, at all levels of education. More about the Bhutan's education system can be seen [here](http://www.education.gov.bt/documents/10180/12664/Annual+Education+Statistics+2016.pdf/8dc6828d-4de3-4e57-bc8c-0f6e9930422e?version=1.0)  
 
 # High level specifications
 
