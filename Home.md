@@ -37,3 +37,15 @@ The Ministry can add teachers and view all the school reports, whereas the offic
 
 * Transfers for the spouse of the principals when the principal gets transferred
 * Meritorious promotion to be approved from the ministry and Royal Civil Service Commission
+
+
+# Key modules or components expected
+* Web desktop system
+* Mobile version (Android, iOS)
+* Open Data Application Programming Interface (API)
+
+
+# Other requirements
+* Languages included for the interface. Bhutanese and English
+* Accessibility
+* Documentation.
